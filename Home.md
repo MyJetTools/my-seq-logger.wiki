@@ -1,10 +1,11 @@
 
+## Dependencies
 To start using SeqLogger - dependencies have to be added:
 
 ```toml
 [dependencies]
-my-logger = { tag = "0.2.0", git = "https://github.com/MyJetTools/my-logger.git" }
-my-seq-logger = { tag = "0.2.0", git = "https://github.com/MyJetTools/my-seq-logger.git" }
+my-logger = { tag = "last", git = "https://github.com/MyJetTools/my-logger.git" }
+my-seq-logger = { tag = "last", git = "https://github.com/MyJetTools/my-seq-logger.git" }
 
 rust-extensions = { tag = "last", git = "https://github.com/MyJetTools/rust-extensions.git" }
 ```
