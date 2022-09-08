@@ -1,4 +1,3 @@
-# Welcome to the my-seq-logger wiki!
 
 To start using SeqLogger - dependencies have to be added:
 
