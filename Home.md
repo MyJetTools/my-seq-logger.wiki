@@ -10,7 +10,15 @@ my-seq-logger = { tag = "0.2.0", git = "https://github.com/MyJetTools/my-seq-log
 rust-extensions = { tag = "last", git = "https://github.com/MyJetTools/rust-extensions.git" }
 ```
 
-## Connection string forman
+## Connection string format
+
+To Setup Seq writer connection string must be specified like
+
+```
+Url=http://127.0.0.1:5678;ApiKey=123123;FlushLogsChunk=50;FlushDelay=1
+```
+
+## How to plug it
 
 To Plug the Seq and start using it:
 
